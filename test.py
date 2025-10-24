@@ -1,3 +1,3 @@
 def return_2n(n):
     #write your solution here
-    pass
+    return 2 * n
